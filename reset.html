@@ -47,6 +47,7 @@ textarea{width:100%;font:inherit;border:2px solid var(--ln);border-radius:12px;p
 <body>
 <div class="w">
 <h1>🌿 The 7-Day Year-End Reset</h1>
+<p class="tag">🎄 My Christmas gift to you</p>
 <p class="sub">5 minutes a day · finish 2026 light, fresh &amp; clean ✨ <br>🎧 Headphones on. Let’s go!</p>
 <div class="stats">
 <div class="stat"><span id="xp">0</span> ⭐<small>XP</small></div>
@@ -62,13 +63,13 @@ textarea{width:100%;font:inherit;border:2px solid var(--ln);border-radius:12px;p
 </div>
 <script>
 var D=[
-{e:"🧳",n:"Release",m:"Let go of what stays in 2026",q:"What am I leaving behind in 2026?",a:"Write 3 things on paper, then cross them out or tear them up.",v:""},
-{e:"🌾",n:"Harvest",m:"Honor what you lived",q:"What am I proud of this year?",a:"Write 3 wins and 1 lesson.",v:""},
-{e:"🔋",n:"Energy",m:"Wake up your body",q:"What gives me energy?",a:"Move for 60 seconds to your favorite song.",v:""},
-{e:"🧠",n:"Mind",m:"Quiet the mental noise",q:"What keeps looping in my head?",a:"Brain-dump 5 pending things on paper.",v:""},
-{e:"⚓",n:"Anchor",m:"Choose your 2027 anchor",q:"Which 5-minute habit would I love to keep?",a:"Pick it and set a daily phone reminder.",v:""},
-{e:"🌱",n:"Seed",m:"Plant your direction",q:"What one word do I want for 2027?",a:"Write it on a sticky note and put it where you’ll see it.",v:""},
-{e:"🎆",n:"Crossing",m:"Cross into the new year",q:"What do I want to tell myself a year from now?",a:"Write a 3-line letter to yourself for December 2027.",v:""}
+{e:"🧳",n:"Release",m:"Let go of what stays in 2026",q:"What am I leaving behind in 2026?",a:"Write 3 things on paper, then cross them out or tear them up.",v:"https://youtu.be/OIpJBTLKJUA"},
+{e:"🌾",n:"Harvest",m:"Honor what you lived",q:"What am I proud of this year?",a:"Write 3 wins and 1 lesson.",v:"https://youtu.be/BydI16qcUeo"},
+{e:"🔋",n:"Energy",m:"Wake up your body",q:"What gives me energy?",a:"Move for 60 seconds to your favorite song.",v:"https://youtu.be/THLyBIfHzLY"},
+{e:"🧠",n:"Mind",m:"Quiet the mental noise",q:"What keeps looping in my head?",a:"Brain-dump 5 pending things on paper.",v:"https://youtu.be/X8cvwPrlDJ0"},
+{e:"⚓",n:"Anchor",m:"Choose your 2027 anchor",q:"Which 5-minute habit would I love to keep?",a:"Pick it and set a daily phone reminder.",v:"https://youtu.be/DuuZx3xSRQQ"},
+{e:"🌱",n:"Seed",m:"Plant your direction",q:"What one word do I want for 2027?",a:"Write it on a sticky note and put it where you’ll see it.",v:"https://youtu.be/EAoS7Nx1sak"},
+{e:"🎆",n:"Crossing",m:"Cross into the new year",q:"What do I want to tell myself a year from now?",a:"Write a 3-line letter to yourself for December 2027.",v:"https://youtu.be/-VD6f-KNsYU"}
 ];
 var S={c:{},t:{}},sel=0;
 try{var r=localStorage.getItem("ye7");if(r)S=JSON.parse(r)}catch(e){}
@@ -98,7 +99,7 @@ function render(){
  h+='<div class="step'+(S.c[sel+"-0"]?' on':'')+'"><h3>🎧 3 min · Meditate</h3>'+((d.v||PL)?'<a class="v" target="_blank" rel="noopener" href="'+(d.v||PL)+'">▶ Watch today’s practice</a>':'<a class="v off">▶ Video coming soon</a>')+'<label class="chk"><input type="checkbox" data-k="'+sel+'-0"'+(S.c[sel+"-0"]?' checked':'')+'> I did it (+30 ⭐)</label></div>';
  h+='<div class="step'+(S.c[sel+"-1"]?' on':'')+'"><h3>💭 1 min · Ask yourself</h3><p>'+d.q+'</p><textarea rows="2" id="tx" placeholder="Your answer (just for you)">'+(S.t[sel]||"")+'</textarea><label class="chk"><input type="checkbox" data-k="'+sel+'-1"'+(S.c[sel+"-1"]?' checked':'')+'> Answered (+10 ⭐)</label></div>';
  h+='<div class="step'+(S.c[sel+"-2"]?' on':'')+'"><h3>✋ 1 min · Micro-action</h3><p>'+d.a+'</p><label class="chk"><input type="checkbox" data-k="'+sel+'-2"'+(S.c[sel+"-2"]?' checked':'')+'> Done (+10 ⭐)</label></div>';
- if(n==7)h+='<div class="step on"><h3>🎆 2026: closed. Fresh &amp; clean.</h3><p>You showed up 7 days in a row. See you in 2027 ✨</p></div>';
+ if(n==7)h+='<div class="step on"><h3>🎆 2026: closed. Fresh &amp; clean.</h3><p>You showed up 7 days in a row. See you in 2027 ✨</p><a class="v" target="_blank" rel="noopener" href="https://youtube.com/shorts/G0rrlXf87Qs">🎁 Watch my final message</a><br><a class="v" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSdUGrXkNOLnTyZEOChphXWt0DfKLr6bUzipyfZGha9q5v1MUg/viewform">💬 Share your experience</a></div>';
  var c=document.getElementById("card");c.innerHTML=h;
  document.getElementById("tx").oninput=function(){S.t[sel]=this.value;sv()};
  c.querySelectorAll("input").forEach(function(i){i.onchange=function(){var was=ok(sel);S.c[i.dataset.k]=i.checked;sv();var now=ok(sel);
